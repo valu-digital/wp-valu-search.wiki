@@ -6,8 +6,7 @@ Pages can expose superwords by two different ways:
 - Using `wp-valu-search` plugin filters 
 - Using data-attributes recognized by the scraper
 
-`wp-valu-search` filter is placed in php-code, and require
-php code changes when superwords are changed.
+`wp-valu-search` filter is placed in php-code.
 
 Valu Search crawler scrapes contents from HTML DOM elements with
 specific attributes. For superwords this attribute is
