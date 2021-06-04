@@ -41,8 +41,8 @@ function example_superwords_rewrite( $superwords, $post ){
 add_filter( 'valu_search_superwords', __NAMESPACE__ . '\\example_superwords_rewrite', 10, 2 );
 ```
 
-3. Change url you want to target in example code
-4. Validate filter functionality by navigating to 
+2. Change url you want to target in example code
+3. Validate filter functionality by navigating to 
    `<url you want to target here>/?_vsid` `_vsid` is 
    a query parameter send by Valu Searchcrawler, and `wp-valu-search`
    plugin exposes data on page in a script tag.
@@ -59,7 +59,7 @@ add_filter( 'valu_search_superwords', __NAMESPACE__ . '\\example_superwords_rewr
     </script>
     ```
 
-5. Done! After next crawl the page will have the 
+4. Done! After next crawl the page will have the 
    superwords you specified and should be the first
    search result with any superwords you specified
 
