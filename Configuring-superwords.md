@@ -38,7 +38,7 @@ function example_superwords_rewrite( $superwords, $post ){
 
     return $superwords;
 }
-add_filter( 'valu_search_superwords', __NAMESPACE__ . '\\example_superwords_rewrite', 10, 2 );
+add_filter( 'valu_search_superwords', 'example_superwords_rewrite', 10, 2 );
 ```
 
 2. Change url you want to target in example code
