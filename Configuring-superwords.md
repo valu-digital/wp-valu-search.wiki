@@ -1,10 +1,6 @@
-Pages can have any number of superwords, but this is not
-what superwords is meant to be used for. Adding many
-superwords on a page worsens the end used experience.
-
 Superwords are ment for lifting handful of content pages with
-different superwords. If all pages have superwords, no page is
-special.
+different superwords. For example lifting `http://www.site.test/summer-vacation`
+with words `"vacation", "holiday"` as the most important search result.
 
 Pages can expose superwords by two different ways: 
 - Using `wp-valu-search` plugin filters 
@@ -17,6 +13,11 @@ changed.
 Default selectors scrape contents from HTML DOM elements with
 specific attributes. These can be potentially used by the
 content management personel.
+
+Note: If all pages have superwords, no page is
+special. Pages can have any number of superwords, but this is not
+what superwords is meant to be used for. Careless superword
+usage can worsen the end user user-experience.
 
 ## wp-valu-search superword filter
 
@@ -86,7 +87,7 @@ Scraper looks for elements with `data-vs-superwords` data-attribute and their co
 results in:
 `["superword","more"]`
 
-Multiple words in single element are separated into their own superwords
+Multiple words in single element separated with spaces are separated into their own superwords
 
 ```html
     <div data-vs-superwords>superword1 superword2 superword3</div>
