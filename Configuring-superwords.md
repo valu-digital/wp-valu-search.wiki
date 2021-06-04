@@ -4,7 +4,7 @@ when using search terms `"vacation", "holiday"` as the most important search res
 
 Pages can expose superwords by two different ways: 
 - Using `wp-valu-search` plugin filters 
-- Using scraper defaults
+- Using data-attributes recognized by the scraper
 
 `wp-valu-search` filter is placed in php-code, and require
 action from your service provider each time superwords are
@@ -76,7 +76,7 @@ add_filter( 'valu_search_superwords', __NAMESPACE__ . '\\example_superwords_rewr
    superwords you specified and should be the first
    search result with any superwords you specified
 
-## scraper default superword selectors
+## Superword data-attributes
 
 Scraper looks for elements with `data-vs-superwords` data-attribute and their contents.
 
