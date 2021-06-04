@@ -22,39 +22,27 @@ usage can worsen the end user user-experience.
 
 [documentation](https://github.com/valu-digital/wp-valu-search/blob/master/README.md#valu_search_superwords)
 
-Filters can be placed anywhere in php-code, but in this example
-we place them in `wp-content/themes/<theme-name>/lib/valu-search.php`
-
-If you follow this example, be sure to include the file in
-`wp-content/themes/<theme-name>/functions.php`
-
-1. Create `wp-content/themes/<theme-name>/lib/valu-search.php`
-2. Copy example code from below into `valu-search.php`
+1. Add `valu_search_superwords` wp-filter
 
 ```php
-<?php
-
-namespace ValuSearch;
-
 function example_superwords_rewrite( $superwords, $post ){
-	// modify superwords based on post
-	if(get_permalink($post) !== "<url you want to target here>"){
-		return $superwords;
-	}
+    // modify superwords based on post
+    if(get_permalink($post) !== "<url you want to target here>"){
+	return $superwords;
+    }
 
     $superwords = [
         'your-secondary-superword-here',
         'your-superword-here',
     ];
 
-	return $superwords;
+    return $superwords;
 }
 add_filter( 'valu_search_superwords', __NAMESPACE__ . '\\example_superwords_rewrite', 10, 2 );
 ```
 
 3. Change url you want to target in example code
-4. Change superwords you want to expose
-5. Validate filter functionality by navigating to 
+4. Validate filter functionality by navigating to 
    `<url you want to target here>/?_vsid` `_vsid` is 
    a query parameter send by Valu Searchcrawler, and `wp-valu-search`
    plugin exposes data on page in a script tag.
@@ -71,7 +59,7 @@ add_filter( 'valu_search_superwords', __NAMESPACE__ . '\\example_superwords_rewr
     </script>
     ```
 
-6. Done! After next crawl the page will have the 
+5. Done! After next crawl the page will have the 
    superwords you specified and should be the first
    search result with any superwords you specified
 
