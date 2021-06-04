@@ -1,6 +1,6 @@
 Superwords are ment for lifting handful of content pages with
-different superwords. For example lifting `http://www.site.test/summer-vacation`
-with words `"vacation", "holiday"` as the most important search result.
+different superwords. For example lifting page `http://www.site.test/summer-vacation`
+when using search terms `"vacation", "holiday"` as the most important search result.
 
 Pages can expose superwords by two different ways: 
 - Using `wp-valu-search` plugin filters 
