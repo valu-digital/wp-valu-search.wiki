@@ -7,12 +7,11 @@ Pages can expose superwords by two different ways:
 - Using data-attributes recognized by the scraper
 
 `wp-valu-search` filter is placed in php-code, and require
-action from your service provider each time superwords are
-changed.
+php code changes when superwords are changed.
 
-Default selectors scrape contents from HTML DOM elements with
-specific attributes. These can be potentially used by the
-content management personel.
+Valu Search crawler scrapes contents from HTML DOM elements with
+specific attributes. For superwords this attribute is
+`data-vs-superwords`
 
 Note: If all pages have superwords, no page is
 special. Pages can have any number of superwords, but this is not
